@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Mustang",
+    "type": "Car",
+    "year": 1969
+  },
+  {
+    "id": 2,
+    "name": "Golden Retriever",
+    "type": "Dog",
+    "year": 2018
+  },
+  {
+    "id": 3,
+    "name": "Siberian",
+    "type": "Cat",
+    "year": 2020
+  },
+  {
+    "id": 4,
+    "name": "Camaro",
+    "type": "Car",
+    "year": 1975
+  }
+]
